@@ -19,3 +19,6 @@ paramiko==2.4.0
 Werkzeug==0.14.1          # CVE-2019-14806 (weak debugger PIN)
 gunicorn==19.4.5          # CVE-2018-1000164 (request smuggling-style issue)
 aiohttp==3.7.3            # CVE-2021-21330 (open redirect)
+# Auth / crypto
+PyJWT==1.5.0              # CVE-2017-11424 (algorithm confusion)
+pycrypto==2.6.1           # CVE-2013-7459 (unmaintained, no fix)
