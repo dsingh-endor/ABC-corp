@@ -16,3 +16,6 @@ Pillow==8.0.0
 numpy==1.16.0
 cryptography==3.2
 paramiko==2.4.0
+Werkzeug==0.14.1          # CVE-2019-14806 (weak debugger PIN)
+gunicorn==19.4.5          # CVE-2018-1000164 (request smuggling-style issue)
+aiohttp==3.7.3            # CVE-2021-21330 (open redirect)
